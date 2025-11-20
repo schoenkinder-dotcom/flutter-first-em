@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "948694593572",
+    "project_id": "e-ami-91",
+    "storage_bucket": "e-ami-91.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:948694593572:android:443bbcde323c19ee4b68b1",
+        "android_client_info": {
+          "package_name": "com.moha.schwa.eami"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOkvAIz3L53WNv6i8f2qBsKWtnAVhhEeg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
